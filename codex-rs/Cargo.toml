@@ -87,6 +87,7 @@ members = [
     "terminal-detection",
     "codex-experimental-api-macros",
     "plugin",
+    "project-indexer",
 ]
 resolver = "2"
 
@@ -187,6 +188,7 @@ codex-utils-string = { path = "utils/string" }
 codex-utils-template = { path = "utils/template" }
 codex-v8-poc = { path = "v8-poc" }
 codex-windows-sandbox = { path = "windows-sandbox-rs" }
+project-indexer = { path = "project-indexer" }
 core_test_support = { path = "core/tests/common" }
 mcp_test_support = { path = "mcp-server/tests/common" }
 
@@ -272,8 +274,14 @@ quick-xml = "0.38.4"
 rand = "0.9"
 ratatui = "0.29.0"
 ratatui-macros = "0.6.0"
+rayon = "1.10"
 regex = "1.12.3"
 regex-lite = "0.1.8"
+tree-sitter-rust = "0.25"
+tree-sitter-javascript = "0.25"
+tree-sitter-typescript = "0.25"
+tree-sitter-python = "0.25"
+tree-sitter-go = "0.25"
 reqwest = "0.12"
 rmcp = { version = "0.15.0", default-features = false }
 runfiles = { git = "https://github.com/dzbarsky/rules_rust", rev = "b56cbaa8465e74127f1ea216f813cd377295ad81" }
